@@ -25,7 +25,7 @@
 
 I'm a Computer Engineering student at Waterloo who likes figuring out unfamiliar systems and building software that helps people and other developers.
 
-- 💼 Incoming SWE @ Manulife / John Hancock; previously Full Stack Developer @ Fortune 500 APi Group.
+- 💼 Incoming SWE @ Manulife / John Hancock; previously Full Stack Developer @ APi Group.
 - 🔭 Currently exploring developer tooling, AI evals and backend infrastructure.
 - 🎮 Outside code: football, music, singing and Valorant.
 
