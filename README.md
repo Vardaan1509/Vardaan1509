@@ -35,7 +35,7 @@ I'm a Computer Engineering student at Waterloo who likes figuring out unfamiliar
 | :--- | :--- |
 | [**MonolithLens**](https://github.com/Vardaan1509/Monolith_lens) | Published Ruby CLI that traces dependencies and identifies what a code change might break. |
 | [**Netflix Recommender**](https://netlfxrecommend.netlify.app/) | Memory driven recommendations grounded in a real catalogue, learning from feedback across sessions. |
-| **Codemon** | A Waterloo themed, Pokémon inspired adventure with a custom game loop and simulation tested battle mechanics. Built for the UW Computer Science Club. |
+| **Codemon** | A Waterloo themed, Pokémon inspired adventure with a custom game loop and simulation tested battle mechanics. Available to play on the UW Computer Science Club. |
 
 ## My toolkit
 
