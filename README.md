@@ -1,20 +1,60 @@
-# Hi 👋, I'm Vardaan Mehandiratta
 
-### 🚀 Computer Engineering @ University of Waterloo | Class of 2030
-I'm a passionate Full Stack Developer and AI enthusiast based in Waterloo, ON. I love building scalable web applications, architecting AI agents, and competing in hackathons.
+<p align="center">
+  <img src="./assets/campus-banner.png" alt="Pixel art Waterloo campus at night" width="100%" />
+</p>
 
-- 🔭 I'm currently working on **a variety of full stack projects and attending hackathons.**
-- 🌱 I'm currently learning **Backend architecture, scalable systems, and Agentic AI workflows.**
-- 📫 How to reach me **vmehandi@uwaterloo.ca**
-- 👨‍💻 All of my projects are available at **[https://vardaan.uwce.ca/](https://vardaan.uwce.ca/)**
+<h1 align="center">Hey, I'm Vardaan 👋</h1>
 
-### 🔗 Connect with me:
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&size=19&duration=2800&pause=1100&color=3B82F6&center=true&vCenter=true&width=640&height=45&lines=Computer+Engineering+%40+Waterloo;Building+tools+for+developers;Exploring+AI+evals+and+reliable+systems" alt="Computer Engineering at Waterloo, developer tooling and AI evals" />
+</p>
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Vardaan1509)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vardaanm15/)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/verdy1509)
-[![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/verdy1509)
+<p align="center">
+  <a href="https://vardaan.uwce.ca/">
+    <img src="https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
+  </a>
+  <a href="https://www.linkedin.com/in/vardaanm15/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:vmehandi@uwaterloo.ca">
+    <img src="https://img.shields.io/badge/Email-30363D?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</p>
 
-### 🛠️ Languages and Tools:
+## A little about me
 
-[![My Skills](https://skillicons.dev/icons?i=angular,arduino,bash,c,cpp,css,docker,express,fastapi,firebase,git,html,js,jest,kubernetes,mongodb,mysql,nodejs,postgres,postman,py,react,tailwind,ts&perline=13)](https://skillicons.dev)
+I'm a Computer Engineering student at Waterloo who likes figuring out unfamiliar systems and building software that helps people and other developers.
+
+- 💼 Incoming SWE @ Manulife / John Hancock; previously Full Stack Developer @ Fortune 500 APi Group.
+- 🔭 Currently exploring developer tooling, AI evals and backend infrastructure.
+- 🎮 Outside code: football, music, singing and Valorant.
+
+## Things I've built
+
+| Project | What it does |
+| :--- | :--- |
+| [**MonolithLens**](https://github.com/Vardaan1509/Monolith_lens) | Published Ruby CLI that traces dependencies and identifies what a code change might break. |
+| [**Netflix Recommender**](https://netlfxrecommend.netlify.app/) | Memory driven recommendations grounded in a real catalogue, learning from feedback across sessions. |
+| **Codemon** | A Waterloo themed, Pokémon inspired adventure with a custom game loop and simulation tested battle mechanics. Built for the UW Computer Science Club. |
+
+## My toolkit
+
+**Languages**
+
+[![Languages](https://skillicons.dev/icons?i=ts,js,py,cs,cpp,java,go,ruby,rust&perline=9)](https://skillicons.dev)
+
+**Application development**
+
+[![Frameworks](https://skillicons.dev/icons?i=react,nextjs,nodejs,dotnet,rails,fastapi,django,spring,vue,angular&perline=10)](https://skillicons.dev)
+
+**Infrastructure, data & tools**
+
+[![Infrastructure and tools](https://skillicons.dev/icons?i=aws,azure,gcp,docker,kubernetes,postgres,redis,mongodb,git,linux&perline=10)](https://skillicons.dev)
+
+---
+
+<p align="center">
+  Always up for interesting projects, hackathons, research, internships or a good conversation about tech.
+</p>
+
+<p align="center"><b>Let's build something.</b></p>
